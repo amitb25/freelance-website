@@ -1,0 +1,246 @@
+/* Mobile Apps Page Styles */
+
+.mobile-hero {
+  background: linear-gradient(135deg, var(--color-primary-dark) 0%, #1e1b4b 100%);
+}
+
+.mobile-hero .hero-cta {
+  margin-top: var(--spacing-xl);
+}
+
+/* Benefits Section */
+.benefits-section {
+  background: var(--color-white);
+  padding: var(--spacing-3xl) 0;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-xl);
+}
+
+.benefit-card {
+  text-align: center;
+  padding: var(--spacing-lg);
+}
+
+.benefit-icon {
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-primary-50);
+  color: var(--color-primary);
+  border-radius: var(--radius-xl);
+  margin: 0 auto var(--spacing-md);
+}
+
+.benefit-card h3 {
+  font-size: var(--font-size-lg);
+  font-weight: 600;
+  color: var(--color-gray-900);
+  margin-bottom: var(--spacing-sm);
+}
+
+.benefit-card p {
+  font-size: var(--font-size-sm);
+  color: var(--color-gray-500);
+  margin: 0;
+}
+
+/* Mobile Services Section */
+.mobile-services-section {
+  background: var(--color-bg);
+}
+
+.mobile-services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-xl);
+}
+
+.mobile-service-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.service-feature-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  margin-top: auto;
+  padding-top: var(--spacing-lg);
+}
+
+.service-feature-list li {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  font-size: var(--font-size-sm);
+  color: var(--color-gray-600);
+}
+
+.service-feature-list li svg {
+  color: var(--color-success);
+  flex-shrink: 0;
+}
+
+/* Process Section */
+.process-section {
+  background: var(--color-white);
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: var(--spacing-lg);
+}
+
+.process-card {
+  text-align: center;
+  padding: var(--spacing-lg);
+  position: relative;
+}
+
+.process-card::after {
+  content: '';
+  position: absolute;
+  top: 40px;
+  right: -20px;
+  width: 40px;
+  height: 2px;
+  background: var(--color-gray-200);
+}
+
+.process-card:last-child::after {
+  display: none;
+}
+
+.process-step {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background: var(--color-primary);
+  color: var(--color-white);
+  font-size: var(--font-size-sm);
+  font-weight: 700;
+  border-radius: var(--radius-full);
+  margin-bottom: var(--spacing-md);
+}
+
+.process-card h3 {
+  font-size: var(--font-size-base);
+  font-weight: 600;
+  color: var(--color-gray-900);
+  margin-bottom: var(--spacing-sm);
+}
+
+.process-card p {
+  font-size: var(--font-size-sm);
+  color: var(--color-gray-500);
+  margin: 0;
+}
+
+/* Mobile CTA */
+.mobile-cta {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+  padding: var(--spacing-4xl) 0;
+}
+
+.mobile-cta .cta-content {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.mobile-cta h2 {
+  font-size: var(--font-size-3xl);
+  font-weight: 700;
+  color: var(--color-white);
+  margin-bottom: var(--spacing-md);
+}
+
+.mobile-cta p {
+  font-size: var(--font-size-lg);
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: var(--spacing-xl);
+}
+
+.mobile-cta .cta-actions {
+  display: flex;
+  justify-content: center;
+  gap: var(--spacing-md);
+}
+
+.mobile-cta .btn-primary {
+  background: var(--color-white);
+  color: var(--color-primary);
+}
+
+.mobile-cta .btn-primary:hover {
+  background: var(--color-gray-50);
+}
+
+.mobile-cta .btn-outline {
+  border-color: rgba(255, 255, 255, 0.5);
+  color: var(--color-white);
+}
+
+.mobile-cta .btn-outline:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: var(--color-white);
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .process-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .process-card::after {
+    display: none;
+  }
+}
+
+@media (max-width: 1024px) {
+  .benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .mobile-services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .benefits-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mobile-services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .process-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-xl);
+  }
+
+  .mobile-cta h2 {
+    font-size: var(--font-size-2xl);
+  }
+
+  .mobile-cta .cta-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .mobile-cta .btn {
+    width: 100%;
+    max-width: 300px;
+  }
+}

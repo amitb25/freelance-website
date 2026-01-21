@@ -1,0 +1,318 @@
+/* eCommerce Page Styles */
+
+.ecommerce-hero {
+  background: linear-gradient(135deg, #059669 0%, #047857 100%);
+}
+
+.ecommerce-hero .hero-cta {
+  margin-top: var(--spacing-xl);
+}
+
+/* Features Section */
+.ecommerce-features-section {
+  background: var(--color-bg);
+}
+
+.ecommerce-features-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-xl);
+}
+
+.ecommerce-feature-card {
+  text-align: center;
+}
+
+.ecommerce-feature-card .card-icon {
+  margin: 0 auto var(--spacing-lg);
+}
+
+/* Platforms Section */
+.platforms-section {
+  background: var(--color-white);
+}
+
+.platforms-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-xl);
+}
+
+.platform-card {
+  background: var(--color-bg);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-2xl);
+  transition: all var(--transition-base);
+  border: 2px solid transparent;
+}
+
+.platform-card:hover {
+  background: var(--color-white);
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-lg);
+}
+
+.platform-name {
+  font-size: var(--font-size-2xl);
+  font-weight: 700;
+  color: var(--color-gray-900);
+  margin-bottom: var(--spacing-md);
+}
+
+.platform-description {
+  font-size: var(--font-size-base);
+  color: var(--color-gray-600);
+  margin-bottom: var(--spacing-lg);
+  line-height: 1.7;
+}
+
+.platform-features {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-lg);
+}
+
+.platform-features li {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  font-size: var(--font-size-sm);
+  color: var(--color-gray-700);
+}
+
+.platform-features li svg {
+  color: var(--color-success);
+  flex-shrink: 0;
+}
+
+.platform-best {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding-top: var(--spacing-md);
+  border-top: 1px solid var(--color-gray-200);
+}
+
+.best-label {
+  font-size: var(--font-size-sm);
+  color: var(--color-gray-500);
+}
+
+.best-value {
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+/* Benefits List Section */
+.benefits-list-section {
+  background: var(--color-bg);
+}
+
+.benefits-list-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-4xl);
+  align-items: center;
+}
+
+.benefits-list-content h2 {
+  font-size: var(--font-size-3xl);
+  margin-bottom: var(--spacing-md);
+}
+
+.benefits-list-content > p {
+  color: var(--color-gray-600);
+  margin-bottom: var(--spacing-xl);
+}
+
+.benefits-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-md);
+}
+
+.benefits-list li {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  font-size: var(--font-size-base);
+  color: var(--color-gray-700);
+}
+
+.benefits-list li svg {
+  color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.benefits-visual-card {
+  background: var(--color-white);
+  border-radius: var(--radius-2xl);
+  padding: var(--spacing-3xl);
+  text-align: center;
+  box-shadow: var(--shadow-xl);
+}
+
+.benefits-visual-card svg {
+  color: var(--color-primary);
+  margin-bottom: var(--spacing-lg);
+}
+
+.benefits-visual-card h4 {
+  font-size: var(--font-size-2xl);
+  font-weight: 700;
+  color: var(--color-gray-900);
+  margin-bottom: var(--spacing-md);
+}
+
+.benefits-visual-card p {
+  color: var(--color-gray-600);
+  margin: 0;
+}
+
+/* Payment Section */
+.payment-section {
+  background: var(--color-white);
+}
+
+.payment-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-xl);
+}
+
+.payment-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-md);
+  padding: var(--spacing-2xl);
+  background: var(--color-bg);
+  border-radius: var(--radius-xl);
+  transition: all var(--transition-base);
+}
+
+.payment-card:hover {
+  background: var(--color-white);
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-4px);
+}
+
+.payment-card svg {
+  color: var(--color-primary);
+}
+
+.payment-card span {
+  font-size: var(--font-size-lg);
+  font-weight: 600;
+  color: var(--color-gray-700);
+}
+
+/* eCommerce CTA */
+.ecommerce-cta {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+  padding: var(--spacing-4xl) 0;
+}
+
+.ecommerce-cta .cta-content {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.ecommerce-cta h2 {
+  font-size: var(--font-size-3xl);
+  font-weight: 700;
+  color: var(--color-white);
+  margin-bottom: var(--spacing-md);
+}
+
+.ecommerce-cta p {
+  font-size: var(--font-size-lg);
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: var(--spacing-xl);
+}
+
+.ecommerce-cta .cta-actions {
+  display: flex;
+  justify-content: center;
+  gap: var(--spacing-md);
+}
+
+.ecommerce-cta .btn-primary {
+  background: var(--color-white);
+  color: var(--color-primary);
+}
+
+.ecommerce-cta .btn-primary:hover {
+  background: var(--color-gray-50);
+}
+
+.ecommerce-cta .btn-outline {
+  border-color: rgba(255, 255, 255, 0.5);
+  color: var(--color-white);
+}
+
+.ecommerce-cta .btn-outline:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: var(--color-white);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .ecommerce-features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .platforms-grid {
+    grid-template-columns: 1fr;
+    max-width: 500px;
+    margin: 0 auto;
+  }
+
+  .benefits-list-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-3xl);
+  }
+
+  .benefits-list-content {
+    text-align: center;
+  }
+
+  .benefits-list {
+    justify-content: center;
+  }
+
+  .payment-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .ecommerce-features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .benefits-list {
+    grid-template-columns: 1fr;
+  }
+
+  .payment-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ecommerce-cta h2 {
+    font-size: var(--font-size-2xl);
+  }
+
+  .ecommerce-cta .cta-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .ecommerce-cta .btn {
+    width: 100%;
+    max-width: 300px;
+  }
+}
