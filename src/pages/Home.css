@@ -1,9 +1,9 @@
-/* Home Page Styles */
+/* Home Page Styles - Dark Theme */
 
 /* Hero Section */
 .hero {
   padding: var(--spacing-4xl) 0;
-  background: linear-gradient(135deg, var(--color-bg) 0%, var(--color-white) 50%, var(--color-primary-50) 100%);
+  background: var(--color-bg);
   overflow: hidden;
   position: relative;
 }
@@ -15,7 +15,7 @@
   right: -20%;
   width: 80%;
   height: 150%;
-  background: radial-gradient(circle, var(--color-primary-100) 0%, transparent 70%);
+  background: radial-gradient(circle, var(--color-primary-50) 0%, transparent 70%);
   opacity: 0.5;
   pointer-events: none;
 }
@@ -38,14 +38,13 @@
   align-items: center;
   gap: var(--spacing-sm);
   padding: var(--spacing-sm) var(--spacing-md);
-  background: var(--color-white);
-  border: 1px solid var(--color-gray-200);
+  background: var(--color-bg-card);
+  border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: var(--radius-full);
   font-size: var(--font-size-sm);
   font-weight: 500;
-  color: var(--color-gray-700);
+  color: var(--color-gray-500);
   margin-bottom: var(--spacing-xl);
-  box-shadow: var(--shadow-sm);
 }
 
 .hero-badge svg {
@@ -56,7 +55,7 @@
   font-size: var(--font-size-5xl);
   font-weight: 800;
   line-height: 1.1;
-  color: var(--color-gray-900);
+  color: var(--color-white);
   margin-bottom: var(--spacing-xl);
 }
 
@@ -69,7 +68,7 @@
 
 .hero-description {
   font-size: var(--font-size-lg);
-  color: var(--color-gray-600);
+  color: var(--color-gray-500);
   line-height: 1.7;
   margin-bottom: var(--spacing-2xl);
 }
@@ -91,7 +90,7 @@
   align-items: center;
   gap: var(--spacing-sm);
   font-size: var(--font-size-sm);
-  color: var(--color-gray-600);
+  color: var(--color-gray-500);
 }
 
 .hero-feature svg {
@@ -115,12 +114,13 @@
   justify-content: center;
   gap: var(--spacing-sm);
   padding: var(--spacing-xl) var(--spacing-2xl);
-  background: var(--color-white);
+  background: var(--color-bg-card);
   border-radius: var(--radius-xl);
-  box-shadow: var(--shadow-xl);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
   font-weight: 600;
-  color: var(--color-gray-700);
+  color: var(--color-white);
   animation: float 3s ease-in-out infinite;
+  border: 1px solid rgba(255, 255, 255, 0.05);
 }
 
 .hero-card svg {
@@ -148,13 +148,13 @@
 .hero-shape {
   position: absolute;
   border-radius: 50%;
-  opacity: 0.6;
+  opacity: 0.3;
 }
 
 .hero-shape-1 {
   width: 300px;
   height: 300px;
-  background: linear-gradient(135deg, var(--color-primary-100) 0%, var(--color-primary-50) 100%);
+  background: linear-gradient(135deg, var(--color-primary) 0%, transparent 100%);
   top: 20%;
   left: 30%;
 }
@@ -162,7 +162,7 @@
 .hero-shape-2 {
   width: 150px;
   height: 150px;
-  background: var(--color-primary-100);
+  background: var(--color-primary);
   bottom: 20%;
   right: 20%;
 }
@@ -178,10 +178,10 @@
 
 /* Stats Section */
 .stats-section {
-  background: var(--color-white);
+  background: var(--color-bg-alt);
   padding: var(--spacing-3xl) 0;
-  border-top: 1px solid var(--color-gray-100);
-  border-bottom: 1px solid var(--color-gray-100);
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
 }
 
 .stats-grid {
@@ -243,7 +243,7 @@
 
 /* Why Choose Us Section */
 .why-us-section {
-  background: var(--color-white);
+  background: var(--color-bg-alt);
 }
 
 .why-us-grid {
@@ -259,7 +259,7 @@
 
 .why-us-description {
   font-size: var(--font-size-lg);
-  color: var(--color-gray-600);
+  color: var(--color-gray-500);
   margin-bottom: var(--spacing-xl);
   line-height: 1.7;
 }
@@ -276,7 +276,7 @@
   align-items: center;
   gap: var(--spacing-sm);
   font-size: var(--font-size-base);
-  color: var(--color-gray-700);
+  color: var(--color-gray-600);
 }
 
 .why-us-features li svg {
@@ -290,15 +290,16 @@
 }
 
 .why-us-card {
-  background: var(--color-bg);
+  background: var(--color-bg-card);
   padding: var(--spacing-xl);
   border-radius: var(--radius-xl);
   transition: all var(--transition-base);
+  border: 1px solid rgba(255, 255, 255, 0.05);
 }
 
 .why-us-card:hover {
-  background: var(--color-white);
-  box-shadow: var(--shadow-lg);
+  border-color: var(--color-primary);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
   transform: translateX(8px);
 }
 
@@ -317,7 +318,7 @@
 .why-us-card h4 {
   font-size: var(--font-size-lg);
   font-weight: 600;
-  color: var(--color-gray-900);
+  color: var(--color-white);
   margin-bottom: var(--spacing-sm);
 }
 

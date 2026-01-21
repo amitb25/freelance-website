@@ -35,11 +35,7 @@ const Footer = () => {
           {/* Brand Column */}
           <div className="footer-brand">
             <Link to="/" className="footer-logo">
-              <span className="logo-text">
-                <span className="logo-blue">Blue</span>
-                <span className="logo-matrix">matrix</span>
-                <span className="logo-solutions">solutions</span>
-              </span>
+              <img src="/logo.png" alt="Blumatrixsolutions" className="footer-logo-image" />
             </Link>
             <p className="footer-description">
               We build powerful websites, mobile apps, software & eCommerce solutions that help startups and businesses grow.
@@ -90,8 +86,8 @@ const Footer = () => {
             <ul className="footer-contact">
               <li>
                 <Mail size={18} />
-                <a href="mailto:contact@bluematrixsolutions.com">
-                  contact@bluematrixsolutions.com
+                <a href="mailto:contact@blumatrixsolutions.com">
+                  contact@blumatrixsolutions.com
                 </a>
               </li>
               <li>
@@ -108,7 +104,7 @@ const Footer = () => {
 
         {/* Footer Bottom */}
         <div className="footer-bottom">
-          <p>&copy; {currentYear} Bluematrixsolutions. All rights reserved.</p>
+          <p>&copy; {currentYear} Blumatrixsolutions. All rights reserved.</p>
           <div className="footer-bottom-links">
             <Link to="/privacy">Privacy Policy</Link>
             <Link to="/terms">Terms of Service</Link>

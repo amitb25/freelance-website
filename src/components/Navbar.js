@@ -47,11 +47,7 @@ const Navbar = () => {
       <div className="container">
         <nav className="navbar-inner">
           <Link to="/" className="navbar-logo">
-            <span className="logo-text">
-              <span className="logo-blue">Blue</span>
-              <span className="logo-matrix">matrix</span>
-              <span className="logo-solutions">solutions</span>
-            </span>
+            <img src="/logo.png" alt="Blumatrixsolutions" className="logo-image" />
           </Link>
 
           <ul className={`navbar-links ${isOpen ? 'active' : ''}`}>
