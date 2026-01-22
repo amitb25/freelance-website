@@ -6,12 +6,13 @@ import {
   ShoppingCart,
   Palette,
   Server,
-  Headphones,
   ArrowRight,
   CheckCircle,
   Users,
   Award,
-  Clock
+  Clock,
+  PenTool,
+  Film
 } from 'lucide-react';
 import './Home.css';
 
@@ -48,9 +49,15 @@ const Home = () => {
       link: '/services'
     },
     {
-      icon: Headphones,
-      title: 'Maintenance & Support',
-      description: 'Ongoing support, updates, and optimization to keep your products running smoothly.',
+      icon: PenTool,
+      title: 'Graphics Design',
+      description: 'Eye-catching logos, banners, and marketing materials that elevate your brand.',
+      link: '/services'
+    },
+    {
+      icon: Film,
+      title: 'Video Editing',
+      description: 'Professional video editing for promotional content, reels, and YouTube videos.',
       link: '/services'
     }
   ];

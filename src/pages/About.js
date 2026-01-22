@@ -9,7 +9,12 @@ import {
   MessageSquare,
   Lightbulb,
   Rocket,
-  ArrowRight
+  ArrowRight,
+  ExternalLink,
+  Code,
+  PenTool,
+  Briefcase,
+  Globe
 } from 'lucide-react';
 import './About.css';
 
@@ -75,6 +80,50 @@ const About = () => {
     { number: '30+', label: 'Happy Clients' },
     { number: '5+', label: 'Years Experience' },
     { number: '98%', label: 'Client Satisfaction' }
+  ];
+
+  const team = [
+    
+    {
+      id: 'gajala-anjum',
+      name: 'Gajala Anjum Ahemad',
+      role: 'Business Development Manager',
+      icon: Briefcase,
+      image: '/team/gajala-anjum.jpg',
+      description: 'Strategic thinker driving business growth and building lasting client relationships.',
+      skills: ['Sales Strategy', 'Client Relations', 'Project Management', 'Marketing'],
+      portfolioLink: '/team/gajala-anjum'
+    },
+    {
+      id: 'amit-balapure',
+      name: 'Amit Balapure',
+      role: 'Lead Developer',
+      icon: Code,
+      image: '/team/amit-balapure.jpg',
+      description: 'Full-stack developer with expertise in React, Node.js, PHP (Laravel) and cloud technologies.',
+      skills: ['React', 'Node.js', 'Laravel', 'AWS'],
+      portfolioLink: '/team/amit-balapure'
+    },
+    {
+      id: 'shafaat-khan',
+      name: 'Shafaat Khan',
+      role: 'WordPress & Shopify Developer',
+      icon: Globe,
+      image: '/team/shafaat-khan.jpg',
+      description: 'Expert in building custom WordPress themes, plugins and Shopify stores for businesses.',
+      skills: ['WordPress', 'Shopify', 'WooCommerce', 'PHP'],
+      portfolioLink: '/team/shafaat-khan'
+    },
+    {
+      id: 'chaitanya-thakre',
+      name: 'Chaitanya Thakre',
+      role: 'Graphics & Video Editor',
+      icon: PenTool,
+      image: '/team/chaitanya-thakre.jpg',
+      description: 'Creative professional crafting stunning graphics and engaging video content for brands.',
+      skills: ['Photoshop', 'Illustrator', 'Premiere Pro', 'After Effects'],
+      portfolioLink: '/team/chaitanya-thakre'
+    }
   ];
 
   return (
@@ -151,6 +200,46 @@ const About = () => {
               <div key={index} className="about-stat-item">
                 <span className="about-stat-number">{stat.number}</span>
                 <span className="about-stat-label">{stat.label}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Team Section */}
+      <section className="section team-section">
+        <div className="container">
+          <div className="section-header">
+            <span className="section-subtitle">Our Team</span>
+            <h2 className="section-title">Meet Our Team</h2>
+            <p className="section-description">
+              A talented team of developers, designers, and creative professionals dedicated to bringing your vision to life.
+            </p>
+          </div>
+          <div className="team-grid">
+            {team.map((member, index) => (
+              <div key={index} className="team-card">
+                <div className="team-image-wrapper">
+                  <div className="team-image-placeholder">
+                    <member.icon size={48} />
+                  </div>
+                  {/* Replace with actual image when available */}
+                  {/* <img src={member.image} alt={member.name} className="team-image" /> */}
+                </div>
+                <div className="team-info">
+                  <h3 className="team-name">{member.name}</h3>
+                  <span className="team-role">{member.role}</span>
+                  <p className="team-description">{member.description}</p>
+                  <div className="team-skills">
+                    {member.skills.map((skill, idx) => (
+                      <span key={idx} className="team-skill-tag">{skill}</span>
+                    ))}
+                  </div>
+                  <Link to={member.portfolioLink} className="team-portfolio-link">
+                    View Portfolio
+                    <ExternalLink size={16} />
+                  </Link>
+                </div>
               </div>
             ))}
           </div>

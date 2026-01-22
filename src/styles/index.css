@@ -4,12 +4,15 @@
 ======================================== */
 
 :root {
-  /* Colors - Dark Theme */
-  --color-primary: #2E86AB;
-  --color-primary-dark: #236B8E;
-  --color-primary-light: #4A9EC2;
-  --color-primary-50: rgba(46, 134, 171, 0.1);
-  --color-primary-100: rgba(46, 134, 171, 0.2);
+  /* Colors - Dark Theme with Gold/Amber Accent */
+  --color-primary: #06B6D4;
+  --color-primary-dark: #0891B2;
+  --color-primary-light: #22D3EE;
+  --color-primary-50: rgba(6, 182, 212, 0.15);
+  --color-primary-100: rgba(6, 182, 212, 0.25);
+  --gradient-primary: linear-gradient(135deg, #06B6D4 0%, #8B5CF6 100%);
+  --gradient-shine: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.15), transparent);
+  --glow-primary: 0 0 20px rgba(6, 182, 212, 0.5), 0 0 40px rgba(6, 182, 212, 0.3);
 
   --color-bg: #0e1415;
   --color-bg-alt: #141b1c;
@@ -167,14 +170,22 @@ input, textarea, select {
   display: inline-block;
   font-size: var(--font-size-sm);
   font-weight: 600;
-  color: var(--color-primary);
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
   text-transform: uppercase;
   letter-spacing: 0.1em;
   margin-bottom: var(--spacing-sm);
   padding: var(--spacing-xs) var(--spacing-md);
-  background: var(--color-primary-50);
+  position: relative;
   border-radius: var(--radius-full);
-  border: 1px solid var(--color-primary);
+  border: 1px solid transparent;
+  background-image: linear-gradient(var(--color-bg), var(--color-bg)), var(--gradient-primary);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+  -webkit-text-fill-color: unset;
+  color: var(--color-primary-light);
 }
 
 .section-title {
@@ -226,15 +237,33 @@ p {
 }
 
 .btn-primary {
-  background: var(--color-primary);
+  background: var(--gradient-primary);
   color: var(--color-white);
-  box-shadow: 0 4px 14px 0 rgba(79, 70, 229, 0.4);
+  box-shadow: 0 4px 15px rgba(6, 182, 212, 0.4), 0 0 30px rgba(139, 92, 246, 0.2);
+  position: relative;
+  overflow: hidden;
+  font-weight: 600;
+}
+
+.btn-primary::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  transition: left 0.5s ease;
+}
+
+.btn-primary:hover::before {
+  left: 100%;
 }
 
 .btn-primary:hover {
-  background: var(--color-primary-dark);
-  transform: translateY(-2px);
-  box-shadow: 0 6px 20px 0 rgba(79, 70, 229, 0.5);
+  background: linear-gradient(135deg, #22D3EE 0%, #A78BFA 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(6, 182, 212, 0.5), 0 0 50px rgba(139, 92, 246, 0.3);
 }
 
 .btn-secondary {
@@ -252,11 +281,14 @@ p {
   background: transparent;
   color: var(--color-primary);
   border: 2px solid var(--color-primary);
+  box-shadow: 0 0 15px rgba(6, 182, 212, 0.2);
 }
 
 .btn-outline:hover {
-  background: var(--color-primary);
+  background: var(--gradient-primary);
   color: var(--color-white);
+  border-color: transparent;
+  box-shadow: 0 0 25px rgba(6, 182, 212, 0.4);
 }
 
 .btn-lg {
@@ -280,9 +312,10 @@ p {
 }
 
 .card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+  transform: translateY(-6px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4), 0 0 30px rgba(6, 182, 212, 0.15);
   border-color: var(--color-primary);
+  border-image: var(--gradient-primary) 1;
 }
 
 .card-icon {
@@ -291,10 +324,11 @@ p {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: var(--color-primary-50);
-  color: var(--color-primary);
+  background: var(--gradient-primary);
+  color: var(--color-white);
   border-radius: var(--radius-lg);
   margin-bottom: var(--spacing-lg);
+  box-shadow: 0 4px 15px rgba(6, 182, 212, 0.3);
 }
 
 .card-title {
@@ -495,5 +529,5 @@ p {
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--color-primary);
+  background: var(--gradient-primary);
 }

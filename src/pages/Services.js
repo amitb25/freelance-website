@@ -11,7 +11,9 @@ import {
   Database,
   Layout,
   ArrowRight,
-  CheckCircle
+  CheckCircle,
+  PenTool,
+  Film
 } from 'lucide-react';
 import './Services.css';
 
@@ -111,6 +113,38 @@ const Services = () => {
         'Usability testing'
       ],
       technologies: ['Figma', 'Adobe XD', 'Sketch', 'Prototyping'],
+      link: '/contact'
+    },
+    {
+      icon: PenTool,
+      title: 'Graphics Design',
+      subtitle: 'Creative Visual Solutions',
+      description: 'Eye-catching graphics that communicate your brand message effectively. From logos to marketing materials, we create designs that leave a lasting impression.',
+      features: [
+        'Logo & brand identity',
+        'Social media graphics',
+        'Marketing materials',
+        'Banners & advertisements',
+        'Infographics',
+        'Print design'
+      ],
+      technologies: ['Photoshop', 'Illustrator', 'Canva', 'CorelDRAW'],
+      link: '/contact'
+    },
+    {
+      icon: Film,
+      title: 'Video Editing',
+      subtitle: 'Professional Video Production',
+      description: 'Transform your raw footage into compelling stories. We provide professional video editing services for promotional videos, social media content, and more.',
+      features: [
+        'Promotional videos',
+        'Social media reels',
+        'YouTube video editing',
+        'Motion graphics',
+        'Color grading',
+        'Audio mixing & sync'
+      ],
+      technologies: ['Premiere Pro', 'After Effects', 'DaVinci Resolve', 'Final Cut'],
       link: '/contact'
     },
     {
